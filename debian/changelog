@@ -1,3 +1,46 @@
+rust-cc (1.2.60-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cc 1.2.60 from crates.io using debcargo 2.8.2
+
+ -- James McCoy <jamessan@debian.org>  Mon, 13 Apr 2026 06:35:49 -0400
+
+rust-cc (1.2.34-1) unstable; urgency=medium
+
+  * Team upload
+  * Package cc 1.2.34 from crates.io using debcargo 2.7.11 (Closes: #1099304)
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sun, 5 Oct 2025 20:21:24 -0400
+
+rust-cc (1.2.19-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cc 1.2.19 from crates.io using debcargo 2.7.8
+
+ -- Peter Michael Green <plugwash@debian.org>  Tue, 15 Apr 2025 17:37:22 +0000
+
+rust-cc (1.1.14-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cc 1.1.14 from crates.io using debcargo 2.6.1
+  * Set collapse_features = true
+
+ -- James McCoy <jamessan@debian.org>  Mon, 26 Aug 2024 08:54:15 -0400
+
+rust-cc (1.0.95-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cc 1.0.95 from crates.io using debcargo 2.6.1
+
+ -- James McCoy <jamessan@debian.org>  Mon, 26 Aug 2024 07:04:06 -0400
+
+rust-cc (1.0.83-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cc 1.0.83 from crates.io using debcargo 2.6.0
+
+ -- Peter Michael Green <plugwash@debian.org>  Sat, 23 Sep 2023 02:56:08 +0000
+
 rust-cc (1.0.73-1+pexip24u4) pexip-bookworm; urgency=medium
 
   * New versioning scheme
